@@ -1,0 +1,20 @@
+{
+  "name": "kcl_rs",
+  "package": "kcl-rs",
+  "version": "1.0.0",
+  "title": "مكتبة kcl_rs — مكتبة kcl_rs للغة APL للغة APL",
+  "description": "مكتبة kcl_rs للغة APL. كلمات عربية للغة APL تلف حزمة kcl_rs.",
+  "entry": "kcl_rs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kcl-rs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kcl_rs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kcl_rs"
+}
